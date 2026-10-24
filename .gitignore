@@ -1,0 +1,13 @@
+# API keys
+.env
+
+# cached raw API responses (re-downloaded by the notebook)
+data/raw/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+_test_run.ipynb
+
+# macOS
+.DS_Store
